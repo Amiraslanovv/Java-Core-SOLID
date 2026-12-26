@@ -1,6 +1,6 @@
-method overriding- Scientific calc yazdigimiz method calculator methodundaki 2 int arqumentli
+method overriding- ScientificCalculator sinfinde yazdigimiz metod Calculator sinfindeki 2 int arqumentli
 add metodunu override edir bu runtime polymorfizimdir proqram isleyen zaman obyektine baxir eger cagirilan obyektin
-hemin adli metodu varsa o method isleyir yoxdursa ust sinifdeki veya ust tipdeki metodu cagirir
-method overloading ise Calculator sinfinde eyni adli amma ferqli parametrli metodlardir.3 dene var.
+eyni ad ve eyni parametrli metodu varsa o method isleyir yoxdursa ust sinifdeki veya ust tipdeki metodu cagirir
+method overloading ise Calculator sinfinde eyni adli amma ferqli parametrli metodlardir.3 dene var:2 int,3 int,2 double.
 bu compiletime polimorfizmdir, yeni proqram hele islemeden kompilyasiya vaxti yazilan
 arqumentlerin sayina ve tipine baxir sonra ise hansi metodun cagirilacagina qerar verir.
