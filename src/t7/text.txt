@@ -1,0 +1,3 @@
+ error:t7.Duck inherits unrelated defaults for move() from types t7.Swimmable and t7.Flyable
+ metodu override ederken ise IDE avtomatik ilk yazdigimiz interface in methodunu override edir
+ konfliktin helli ise interfacein adi.super.method olur.

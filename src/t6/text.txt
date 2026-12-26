@@ -1,0 +1,13 @@
+ilkin veziyyetde eger Balans yoxlama servisi Kredit tarixcesi servisine normal muraciet edirse
+bu closed haldir.
+open o zaman olurki Kredit tarixcesi servisine geden requestlerin mueyyen bir faizi ve ya X ardicil
+request fail ve ya timeout alir ve bu servise geden requestlere blok qoyulur, fail fast olur.
+istifadeciye alternativ mesaj gonderilir ve ya alternativ servise yonlendirilir eger varsa.
+half-open ise odurki open veziyyetinin gozleme vaxti bitdikden sonra Kredit tarixcesi servisine request
+atilir gelen requestlerin cox kicik hissesi ile ve mueyyen vaxt araliginda, yerde qalan requestler ise
+ helelik bloklanir. eger fail olarsa ve ya timeout olarsa yeniden open veziyyetine qayidib mueyyen vaxt
+ qeder gozlemeli olur, bir nov servisin isleyib islemediyini yoxlayir.
+diger halda yeni ugurlu cavab gelerse yeniden closed halina qayidir ve gelen requestler Kredit tarixcesi
+servisine yonlendirilir.
+open veziyyetine kecmek sistemi ona gore xilas edirki Kredit tarixcesi servisinden cavab ve ya timeout
+gozleyerken threadler ve resurslar bos yere dolmur, ona gorede problem Balans yoxlama ve diger servislere yayilmir. hemde cokmus servise ust uste request getmediyi ucun berpa olmaga vaxt qazanir.

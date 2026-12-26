@@ -1,0 +1,9 @@
+addim addim ilk once s1 referansi yaranir stack de, heap de ise daha dogrusu string poolda axtarilir o soz
+yoxdur deye yaranir string poolda.
+ikinci ise yene referans yaranir stackde s2 ve string poolda axtarilir hemin "Java" var deye hemin soze point
+olur referans.
+3 de ise yeni bir obyekt yaranir hep yaddasin icinde referansda eyni qaydada stack de qalir, string poolda yaranmir
+== operator referanslari muqayise edir yeni s1,s2 ikiside eyni Java obyektine referansdir deye true olur
+diger terefden s3 ise onlardan tamam ferqlidir o heap yaddasda oldugu ucun false alinir(string poolda deyil yeni bele birsey
+(s3(s1,s2))).
+equals ise unvan deyil mezmunun beraber olub olmadigini yoxlayir

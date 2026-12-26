@@ -1,0 +1,7 @@
+Integer caching kicik integerleri yaddasda saxlayir, araligi (-128-127) qederdir.
+== ise referanslari muqayise edir.a ve b bu araliqda oldugu ucun sadece bir 100 obyekti yaranir
+ve obyektler eyni oldugu ucun true olur.diger terefden 200 ise bu araliqdan kenardadir
+(c ve d ucun) heap de Integer obyekti yaranir ve ikisi de ferqli obyekt olur, bu sebebden false olur.
+heap de obyektler, static fieldler, String poolun ozu,Integer cachingin obyektleri saxlanilir.
+metaspace de metadata,metod adlari saxlanilir.
+stack ise lokal primitiv deyisenleri saxlayir,hemcinin cagirilmis metodlarin framelerini.
